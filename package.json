@@ -1,0 +1,9 @@
+{
+  "name": "fix-it-once",
+  "version": "1.0.0",
+  "description": "Grievance root-cause intelligence and repeat-complaint prevention (prototype)",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}
